@@ -1,0 +1,379 @@
+/* =========================================
+   FUTBOLZONE - ESTILOS GENERALES
+   ========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7f5;
+  color: #1f2937;
+}
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+header {
+  width: 100%;
+  min-height: 75px;
+
+  padding: 15px 40px;
+
+  background: #063b24;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo h1 {
+  color: white;
+  font-size: 28px;
+  white-space: nowrap;
+}
+
+/* =========================================
+   BOTONES DEL HEADER
+   ========================================= */
+
+.header-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 16px;
+
+  border-radius: 7px;
+
+  font-weight: bold;
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* INICIAR SESIÓN */
+
+.btn-login {
+  background: transparent;
+
+  color: white;
+
+  border: 1px solid white;
+}
+
+.btn-login:hover {
+  background: white;
+  color: #063b24;
+}
+
+/* REGISTRARSE */
+
+.btn-register {
+  background: #22c55e;
+
+  color: white;
+
+  border: 1px solid #22c55e;
+}
+
+.btn-register:hover {
+  background: #16a34a;
+
+  border-color: #16a34a;
+}
+
+/* =========================================
+   BANNER PRINCIPAL
+   ========================================= */
+
+.banner {
+  min-height: 560px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      rgba(3, 60, 32, 0.75),
+      rgba(3, 60, 32, 0.75)
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #198754 0px,
+      #198754 70px,
+      #157347 70px,
+      #157347 140px
+    );
+}
+
+.banner-content {
+  max-width: 850px;
+
+  padding: 20px;
+}
+
+.banner-content h2 {
+  font-size: 50px;
+
+  margin-bottom: 20px;
+}
+
+.banner-content p {
+  font-size: 21px;
+
+  margin-bottom: 10px;
+}
+
+/* BOTÓN RESERVAR */
+
+.btn-primary {
+  display: inline-block;
+
+  margin-top: 25px;
+
+  padding: 14px 28px;
+
+  background: #22c55e;
+
+  color: white;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #16a34a;
+
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   SECCIONES GENERALES
+   ========================================= */
+
+.section {
+  padding: 80px 20px;
+}
+
+/* =========================================
+   QUIÉNES SOMOS
+   ========================================= */
+
+.quienes-section {
+  background: white;
+
+  text-align: center;
+}
+
+.quienes-section h2 {
+  color: #063b24;
+
+  font-size: 36px;
+
+  margin-bottom: 20px;
+}
+
+.quienes-texto {
+  max-width: 850px;
+
+  margin: 15px auto;
+
+  color: #6b7280;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+}
+
+/* =========================================
+   BENEFICIOS
+   ========================================= */
+
+.beneficios-section {
+  background: #f3f7f4;
+
+  text-align: center;
+}
+
+.beneficios-section h2 {
+  color: #063b24;
+
+  font-size: 36px;
+}
+
+.beneficios-grid {
+  max-width: 1100px;
+
+  margin: 40px auto 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+
+  flex-wrap: wrap;
+}
+
+.beneficio-card {
+  width: 250px;
+
+  padding: 25px;
+
+  background: white;
+
+  border: 1px solid #dce5de;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.beneficio-card:hover {
+  transform: translateY(-5px);
+
+  border-color: #22c55e;
+}
+
+.beneficio-card h3 {
+  color: #063b24;
+
+  margin-bottom: 12px;
+}
+
+.beneficio-card p {
+  color: #6b7280;
+
+  line-height: 1.6;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+footer {
+  padding: 35px 20px;
+
+  background: #032b1b;
+
+  color: white;
+
+  text-align: center;
+}
+
+footer p {
+  margin-bottom: 8px;
+
+  color: #d1d5db;
+}
+
+/* =========================================
+   RESPONSIVE GENERAL
+   ========================================= */
+
+@media (max-width: 900px) {
+
+  header {
+    padding: 15px 20px;
+
+    gap: 15px;
+  }
+
+  .logo h1 {
+    font-size: 23px;
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn {
+    padding: 8px 11px;
+
+    font-size: 13px;
+  }
+
+  .banner {
+    min-height: 500px;
+  }
+
+  .banner-content h2 {
+    font-size: 38px;
+  }
+
+  .banner-content p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  header {
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+  .logo {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .banner-content h2 {
+    font-size: 30px;
+  }
+
+  .banner-content p {
+    font-size: 17px;
+  }
+
+  .section {
+    padding: 60px 15px;
+  }
+
+  .beneficio-card {
+    width: 100%;
+
+    max-width: 350px;
+  }
+}

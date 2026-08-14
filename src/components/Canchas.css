@@ -1,0 +1,101 @@
+.canchas-container {
+  padding: 80px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.canchas-container h2 {
+  color: #063b24;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.canchas-container > p {
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+
+.canchas-grid {
+  max-width: 1100px;
+  margin: auto;
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.cancha-card {
+  width: 300px;
+  padding: 30px 25px;
+
+  background: #f8faf8;
+
+  border: 1px solid #dce5de;
+  border-radius: 15px;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.cancha-card:hover {
+  transform: translateY(-8px);
+  border-color: #22c55e;
+}
+
+.cancha-card h3 {
+  color: #063b24;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.cancha-card p {
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.cancha-button {
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #0f7a43;
+  color: white;
+
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.cancha-button:hover {
+  background: #063b24;
+}
+
+.cancha-seleccionada {
+  max-width: 600px;
+  margin: 35px auto 0;
+
+  padding: 18px;
+
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  border-radius: 10px;
+
+  color: #166534;
+}
+
+@media (max-width: 600px) {
+  .cancha-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .canchas-container h2 {
+    font-size: 30px;
+  }
+}

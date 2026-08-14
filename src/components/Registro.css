@@ -1,0 +1,104 @@
+.registro-container {
+  padding: 70px 20px;
+  background: #f3f7f4;
+}
+
+.registro-card {
+  max-width: 450px;
+  margin: auto;
+  padding: 35px;
+
+  background: white;
+
+  border-radius: 15px;
+
+  border-top: 5px solid #0f7a43;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.registro-card h2 {
+  text-align: center;
+  color: #063b24;
+  margin-bottom: 10px;
+}
+
+.registro-card > p {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.registro-card .form-group {
+  margin-bottom: 18px;
+}
+
+.registro-card label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.registro-card input {
+  width: 100%;
+  padding: 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+
+  font-size: 15px;
+}
+
+.registro-card input:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+.registro-button {
+  width: 100%;
+  padding: 13px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #0f7a43;
+  color: white;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.registro-button:hover {
+  background: #063b24;
+}
+
+.registro-preview {
+  margin-top: 20px;
+  padding: 15px;
+
+  background: #dcfce7;
+
+  border-left: 4px solid #22c55e;
+
+  border-radius: 7px;
+}
+
+.registro-preview h3 {
+  color: #166534;
+  margin-bottom: 10px;
+}
+
+.registro-preview p {
+  margin: 5px 0;
+}
+
+.registro-message {
+  margin-top: 15px;
+  padding: 12px;
+
+  background: #dbeafe;
+
+  border-radius: 7px;
+
+  text-align: center;
+}

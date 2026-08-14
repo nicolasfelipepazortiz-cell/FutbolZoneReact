@@ -1,0 +1,115 @@
+/* ================================
+   NAVEGACIÓN FUTBOLZONE
+   ================================ */
+
+.navegacion {
+  display: flex;
+  align-items: center;
+}
+
+/* MENÚ */
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  list-style: none;
+}
+
+.menu a {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #22c55e;
+}
+
+/* BOTÓN ☰ */
+
+.menu-button {
+  display: none;
+
+  background: transparent;
+
+  border: none;
+
+  color: white;
+
+  font-size: 30px;
+
+  cursor: pointer;
+}
+
+/* ================================
+   CELULAR
+   ================================ */
+
+@media (max-width: 900px) {
+
+  .menu-button {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+
+    position: absolute;
+
+    top: 60px;
+    right: 0;
+
+    width: 230px;
+
+    padding: 15px;
+
+    background: #063b24;
+
+    border-radius: 10px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    flex-direction: column;
+
+    gap: 5px;
+  }
+
+  .menu.abierto {
+    display: flex;
+  }
+
+  .menu li {
+    width: 100%;
+  }
+
+  .menu a {
+    display: block;
+
+    width: 100%;
+
+    padding: 12px;
+
+    border-radius: 7px;
+
+    text-align: center;
+  }
+
+  .menu a:hover {
+    background: #0f7a43;
+
+    color: white;
+  }
+}

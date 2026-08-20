@@ -1,13 +1,15 @@
 import { useState } from "react";
+import "./App.css";
 
 import Navegacion from "./components/Navegacion";
 import Login from "./components/Login";
 import Registro from "./components/Registro";
 import Canchas from "./components/Canchas";
 import Servicios from "./components/Servicios";
+import Notificaciones from "./components/Notificaciones";
+import Reservas from "./components/Reservas";
 
 function App() {
-
   const [mostrarLogin, setMostrarLogin] =
     useState<boolean>(false);
 
@@ -42,7 +44,9 @@ function App() {
           <button
             className="btn btn-register"
             onClick={() =>
-              setMostrarRegistro(!mostrarRegistro)
+              setMostrarRegistro(
+                !mostrarRegistro
+              )
             }
           >
             {mostrarRegistro
@@ -54,9 +58,11 @@ function App() {
 
       </header>
 
-      {/* BANNER */}
+      {/* CONTENIDO */}
 
       <main>
+
+        {/* BANNER */}
 
         <section
           id="inicio"
@@ -70,7 +76,8 @@ function App() {
             </h2>
 
             <p>
-              La mejor experiencia en fútbol 5, 7 y 11
+              La mejor experiencia en fútbol
+              5, 7 y 11
             </p>
 
             <a
@@ -104,6 +111,14 @@ function App() {
 
         <Servicios />
 
+        {/* NOTIFICACIONES */}
+
+        <Notificaciones />
+
+        {/* RESERVAS */}
+
+        <Reservas />
+
         {/* QUIÉNES SOMOS */}
 
         <section
@@ -116,16 +131,19 @@ function App() {
           </h2>
 
           <p className="quienes-texto">
-            Somos FutbolZone, un complejo deportivo
-            dedicado a ofrecer canchas sintéticas de
-            excelente calidad para disfrutar del fútbol
-            con amigos, familia y equipos deportivos.
+            Somos FutbolZone, un complejo
+            deportivo dedicado a ofrecer
+            canchas sintéticas de excelente
+            calidad para disfrutar del fútbol
+            con amigos, familia y equipos
+            deportivos.
           </p>
 
           <p className="quienes-texto">
-            Contamos con instalaciones modernas,
-            espacios cómodos y un equipo comprometido
-            con brindar una excelente experiencia a
+            Contamos con instalaciones
+            modernas, espacios cómodos y un
+            equipo comprometido con brindar
+            una excelente experiencia a
             nuestros clientes.
           </p>
 
@@ -145,35 +163,55 @@ function App() {
           <div className="beneficios-grid">
 
             <div className="beneficio-card">
-              <h3>💡 Iluminación LED</h3>
+
+              <h3>
+                💡 Iluminación LED
+              </h3>
+
               <p>
-                Disfruta tus partidos con excelente
-                iluminación.
+                Disfruta tus partidos con
+                excelente iluminación.
               </p>
+
             </div>
 
             <div className="beneficio-card">
-              <h3>🌱 Césped de calidad</h3>
+
+              <h3>
+                🌱 Césped de calidad
+              </h3>
+
               <p>
-                Canchas con césped sintético preparado
-                para tus partidos.
+                Canchas con césped sintético
+                preparado para tus partidos.
               </p>
+
             </div>
 
             <div className="beneficio-card">
-              <h3>🚿 Vestuarios</h3>
+
+              <h3>
+                🚿 Vestuarios
+              </h3>
+
               <p>
-                Espacios cómodos para cambiarte
-                después del partido.
+                Espacios cómodos para
+                cambiarte después del partido.
               </p>
+
             </div>
 
             <div className="beneficio-card">
-              <h3>🅿️ Parqueadero</h3>
+
+              <h3>
+                🅿️ Parqueadero
+              </h3>
+
               <p>
-                Espacio para estacionar durante tu
-                visita.
+                Espacio para estacionar
+                durante tu visita.
               </p>
+
             </div>
 
           </div>
@@ -187,8 +225,8 @@ function App() {
       <footer>
 
         <p>
-          © 2026 FutbolZone - Todos los derechos
-          reservados.
+          © 2026 FutbolZone - Todos los
+          derechos reservados.
         </p>
 
         <p>
@@ -200,7 +238,6 @@ function App() {
         </p>
 
       </footer>
-
     </>
   );
 }
